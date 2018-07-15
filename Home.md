@@ -34,8 +34,10 @@ Point Observatory. aesop picks up where the traditional IRAF reduction scripts l
 off, offering an open development, object-oriented Pythonic analysis framework. 
 
 Basic functionality of aesop includes: (1) blaze function normalization by polynomial 
-normalization to observations of early-type stars, (2) a robust least-squares 
+fits to observations of early-type stars, (2) an additional/alternative robust least-squares 
 normalization method, (3) radial velocity measurements (or offset removals) via 
 cross-correlation with model spectra including barycentric radial velocity calculations, 
 and (4) stitching of multiple echelle orders into a simple 1D spectrum. 
+
+
 ```
