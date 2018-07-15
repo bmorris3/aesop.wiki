@@ -50,7 +50,8 @@ package-template, and thus includes self-building documentation and continuous i
 
 # Acknowledgements
 
-We acknowledge invaluable guidance from Suzanne L. Hawley, and Emily Levesque.
+We acknowledge guidance from Suzanne L. Hawley and Emily Levesque, and the invaluable 
+framework and dev team behind the astropy package-template.
 
 # References
 ```
