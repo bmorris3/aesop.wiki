@@ -46,6 +46,12 @@ Some handy additional utilities include methods for download PHOENIX model spect
 CaII H & K "S" index [@Morris:2017]. aesop was built from the Astropy 
 package-template, and thus includes self-building documentation and continuous integration
 [@astropy:2018].
+
+# Acknowledgements
+
+We acknowledge invaluable guidance from Suzanne L. Hawley, and Emily Levesque.
+
+# References
 ```
 
 `paper.bib`:
