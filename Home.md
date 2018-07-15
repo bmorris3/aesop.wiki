@@ -7,7 +7,7 @@ JOSS Submission draft:
 `paper.md`:
 ```
 ---
-title: 'aesop: ARC Echelle Spectrograph Observation Pipeline'
+title: 'aesop: ARC Echelle Spectroscopic Observation Pipeline'
 tags:
   - Python
   - astronomy
@@ -20,7 +20,7 @@ authors:
     orcid: 0000-0003-3601-3180
     affiliation: 1
 affiliations:
- - name: Astronomy Department, University of Washington, Seattle, WA
+ - name: Astronomy Department, University of Washington, Seattle, WA, USA
    index: 1
 date: XX July 2018
 bibliography: paper.bib
@@ -28,11 +28,12 @@ bibliography: paper.bib
 
 # Summary
 
-The ARC Echelle Spectrograph Observation Pipeline, or ``aesop``, is a high resolution 
+The ARC Echelle Spectroscopic Observation Pipeline, or ``aesop``, is a high resolution 
 spectroscopy software toolkit tailored for observations from the Astrophysics Research 
 Consortium (ARC) Echelle Spectrograph mounted on the ARC 3.5 m Telescope at Apache 
 Point Observatory. ``aesop`` picks up where the traditional IRAF reduction scripts leave 
-off, offering an open development, object-oriented Pythonic analysis framework. 
+off, offering an open development, object-oriented Pythonic analysis framework for echelle
+spectra. 
 
 Basic functionality of ``aesop`` includes: (1) blaze function normalization by polynomial 
 fits to observations of early-type stars, (2) an additional/alternative robust least-squares 
